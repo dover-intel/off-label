@@ -1,0 +1,51 @@
+{
+  "schema": "off-label.addon/v1",
+  "id": "community.example.external-signer-bridge",
+  "slug": "example-external-signer-bridge",
+  "name": "Example External Signer Bridge",
+  "version": "1.0.0",
+  "kind": "wallet_bridge",
+  "tier": "community",
+  "shippingState": "active",
+  "category": "finance",
+  "summary": "Watch-only and unsigned transaction handoff starter for an external hardware signer.",
+  "description": "Demonstrates mandatory crypto add-on invariants: zero spend keys, zero in-app keygen, zero spend cap, and Approval Lock on all mutating verbs.",
+  "author": {
+    "name": "Community Author",
+    "url": "https://example.org"
+  },
+  "license": "Apache-2.0",
+  "entrypoint": {
+    "transport": "cli_json",
+    "command": "node",
+    "args": ["{{addonDir}}/bridge.mjs"]
+  },
+  "capabilities": {
+    "readOnly": true,
+    "network": "none",
+    "airGapCompatible": true,
+    "filesystem": "none",
+    "spawnsProcess": true,
+    "backgroundWork": "none",
+    "touchesCrypto": true,
+    "noSpendKeys": true,
+    "zeroLlmSecretExposure": true,
+    "writeRequiresApprovalLock": true,
+    "watchOnlyOrExternalSigner": true,
+    "inAppKeyGeneration": false,
+    "mutatingVerbs": [],
+    "approvalLockFor": ["broadcast*", "send*", "sign*", "spend*", "sweep*", "transfer*", "withdraw*"],
+    "maxSpendCapUsd": 0
+  },
+  "tools": [
+    {
+      "name": "prepare_unsigned_tx",
+      "summary": "Build an unsigned transaction payload for an external hardware signer.",
+      "mutating": false
+    }
+  ],
+  "defaultRoomScope": "room_scoped",
+  "defaultSpendCapUsd": 0,
+  "tags": ["wallet-bridge", "unsigned-only", "template"],
+  "privacyNote": "Watch-only and offline. Never asks for seed phrases or private keys and never signs or broadcasts."
+}

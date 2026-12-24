@@ -1,0 +1,51 @@
+{
+  "schema": "off-label.addon/v1",
+  "id": "community.example.readonly-mcp",
+  "slug": "example-readonly-mcp",
+  "name": "Example Read-Only MCP",
+  "version": "1.0.0",
+  "kind": "mcp",
+  "tier": "community",
+  "shippingState": "active",
+  "category": "developer",
+  "summary": "Minimal read-only, air-gap-compatible local MCP starter add-on.",
+  "description": "Reference template demonstrating zero-idle stdio execution, read-only tool declarations, and strict path safety.",
+  "author": {
+    "name": "Community Author",
+    "url": "https://example.org"
+  },
+  "license": "Apache-2.0",
+  "entrypoint": {
+    "transport": "mcp_stdio",
+    "command": "node",
+    "args": ["{{addonDir}}/server.mjs"]
+  },
+  "capabilities": {
+    "readOnly": true,
+    "network": "none",
+    "airGapCompatible": true,
+    "filesystem": "none",
+    "spawnsProcess": true,
+    "backgroundWork": "none",
+    "touchesCrypto": false,
+    "noSpendKeys": true,
+    "zeroLlmSecretExposure": true,
+    "writeRequiresApprovalLock": true,
+    "watchOnlyOrExternalSigner": true,
+    "inAppKeyGeneration": false,
+    "mutatingVerbs": [],
+    "approvalLockFor": [],
+    "maxSpendCapUsd": 0
+  },
+  "tools": [
+    {
+      "name": "get_status",
+      "summary": "Return static local status JSON with zero network access.",
+      "mutating": false
+    }
+  ],
+  "defaultRoomScope": "room_scoped",
+  "defaultSpendCapUsd": 0,
+  "tags": ["mcp", "template", "air-gap"],
+  "privacyNote": "Runs locally with zero network requests and zero filesystem writes."
+}

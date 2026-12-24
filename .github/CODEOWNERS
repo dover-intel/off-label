@@ -1,0 +1,6 @@
+* @dover-intel/maintainers
+/installers/ @dover-intel/maintainers
+/releases/ @dover-intel/maintainers
+/verifier/ @dover-intel/maintainers
+/addon-sdk/ @dover-intel/maintainers
+SECURITY.md @dover-intel/maintainers

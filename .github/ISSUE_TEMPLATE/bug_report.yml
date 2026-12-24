@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a defect in an installer, offline verifier, release manifest, or desktop/mobile app.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include personal data, secrets, API keys, or private logs. For security vulnerabilities, email `security@doverintel.com`."
+  - type: dropdown
+    id: component
+    attributes:
+      label: Component
+      options:
+        - Installer (install.sh / install.ps1)
+        - Offline Verifier (verifier/verify.mjs)
+        - Release Manifest / SHA256SUMS
+        - Add-on SDK (addon-sdk/)
+        - Desktop App (Windows / macOS / Linux)
+        - Mobile Companion
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version & OS
+      placeholder: "e.g. v0.1.17 / macOS 15.2 arm64"
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Minimal Reproduction
+      description: Synthetic steps only.
+      placeholder: "1. Run ...\n2. Observe ..."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected vs. Observed Output
+    validations:
+      required: true

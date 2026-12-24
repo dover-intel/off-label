@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://off-label.app/schemas/off-label-addon-bundle.v1.schema.json",
+  "title": "off-label Signed Add-on Bundle (off-label.addon-bundle/v1)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "manifest", "files", "digestSha256", "packedAt"],
+  "properties": {
+    "schema": { "const": "off-label.addon-bundle/v1" },
+    "manifest": { "$ref": "./off-label-addon.v1.schema.json" },
+    "files": {
+      "type": "array",
+      "maxItems": 64,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["path", "content"],
+        "properties": {
+          "path": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "content": { "type": "string" }
+        }
+      }
+    },
+    "digestSha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "packedAt": { "type": "string", "format": "date-time" },
+    "signature": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["alg", "keyId", "publicKeyPem", "value"],
+      "properties": {
+        "alg": { "const": "ed25519" },
+        "keyId": { "type": "string", "pattern": "^ed25519-[0-9a-f]{32}$" },
+        "publicKeyPem": { "type": "string", "minLength": 1 },
+        "value": { "type": "string", "minLength": 1 },
+        "signedAt": { "type": "string", "format": "date-time" }
+      }
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "product": "off-label",
+  "version": "0.1.17",
+  "macosVersion": "0.1.14",
+  "publishedAtUtc": "2026-12-24T00:47:45Z",
+  "minisign": {
+    "keyId": "E2A8242FC52B8863",
+    "publicKey": "RWRjiCvFLySo4ojT2M9a+7JLsyuz2hfCZs7+nv9G8OMwxFXbl1yOTPfM"
+  },
+  "macosMinisign": {
+    "version": "0.1.14",
+    "keyId": "C9F55A648F37FF5B",
+    "publicKey": "RWRb/zePZFr1yfjsLy7hWL0jELhvYrGyX/iZFLYbeaLso9M2YCgWyJuH",
+    "checksumsUrl": "https://off-label.app/releases/v0.1.14/SHA256SUMS.txt"
+  },
+  "checksumsUrl": "https://off-label.app/releases/v0.1.17/SHA256SUMS.txt",
+  "artifacts": [
+    {
+      "platform": "windows-x64",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "installer-nsis",
+      "filename": "off-label-0.1.17-windows-x64-setup.exe",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-windows-x64-setup.exe",
+      "bytes": 27891725,
+      "sha256": "0dabea7a6c4c9b12d3ef770d2fe23ca55b999f47931abc7001692ac9afb33b0a",
+      "signatureFile": "off-label-0.1.17-windows-x64-setup.exe.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-windows-x64-setup.exe.sig",
+      "signatureBytes": 452,
+      "signatureSha256": "81884577703070cc9cf65f040763ce8a517ca65f0c5a6d50067beb7086744c4b"
+    },
+    {
+      "platform": "windows-x64",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "installer-msi",
+      "filename": "off-label-0.1.17-windows-x64.msi",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-windows-x64.msi",
+      "bytes": 42046047,
+      "sha256": "106b9871efa9c5e69f4783d04f2b4832155b884d8dbc378e5591d3514e978912",
+      "signatureFile": "off-label-0.1.17-windows-x64.msi.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-windows-x64.msi.sig",
+      "signatureBytes": 444,
+      "signatureSha256": "410020babb38c72781f47df93cfc201ea61d70703f3e0e9c13aa4e1925de3e6b"
+    },
+    {
+      "platform": "windows-x64",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "installer-web",
+      "filename": "Off-Label-Installer-win64.exe",
+      "url": "https://off-label.app/releases/v0.1.17/Off-Label-Installer-win64.exe",
+      "bytes": 67072,
+      "sha256": "731cf95eba4ce84291b85c992e0c7618828c856d9c3cbdabf1e6b17f15fc5eef"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "installer-dmg",
+      "filename": "Panorama-0.1.14-macos-universal.dmg",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.dmg",
+      "bytes": 88420118,
+      "sha256": "30e746aba367e2ba2a2720106343963ab7b7006323357e19646a4bde320d8750",
+      "version": "0.1.14",
+      "keyId": "C9F55A648F37FF5B"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "installer-pkg",
+      "filename": "Panorama-0.1.14-macos-universal.pkg",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.pkg",
+      "bytes": 87357378,
+      "sha256": "2f0446adff8a87523b60646f387a8bd864da2b0890d34351087aa97c106cdaa1",
+      "version": "0.1.14",
+      "keyId": "C9F55A648F37FF5B"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "updater-tar-gz",
+      "filename": "Panorama-0.1.14-macos-universal.app.tar.gz",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz",
+      "bytes": 87040590,
+      "sha256": "582b0b9233c978754bbba67ef40a7374f80808624b1fc67a343cab8e24f87611",
+      "signatureFile": "Panorama-0.1.14-macos-universal.app.tar.gz.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz.sig",
+      "signatureBytes": 456,
+      "signatureSha256": "7a17524cdcd896a8eb0fd08152f6bcf10875ebb51d6299c5c24c084ba21a59ed",
+      "version": "0.1.14",
+      "keyId": "C9F55A648F37FF5B"
+    },
+    {
+      "platform": "linux-x64",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "installer-appimage",
+      "filename": "off-label-0.1.17-linux-x64.AppImage",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-linux-x64.AppImage",
+      "bytes": 130247160,
+      "sha256": "f616b96a41ed57090cfdfe194799e9671937a3bc35a2f675144f6a7c2253bf74",
+      "signatureFile": "off-label-0.1.17-linux-x64.AppImage.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-linux-x64.AppImage.sig",
+      "signatureBytes": 444,
+      "signatureSha256": "a0c65b994f3c38254fa1cd1b36d6afdd3534211091457c910c80693988070690"
+    },
+    {
+      "platform": "linux-x64",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "installer-deb",
+      "filename": "off-label-0.1.17-linux-x64.deb",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-linux-x64.deb",
+      "bytes": 52055070,
+      "sha256": "f1d563128ae939f43ae96b3dc682d5484e20c395aa10a1bec3b9f17176988627"
+    },
+    {
+      "platform": "cross-platform",
+      "version": "0.1.17",
+      "keyId": "E2A8242FC52B8863",
+      "kind": "hot-bundle",
+      "filename": "off-label-0.1.17-app-bundle.tar.gz",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-app-bundle.tar.gz",
+      "bytes": 2843175,
+      "sha256": "a6a430d30851f845bb9625366443f24718b17c8cbb1402a3d049216b2e648be6",
+      "signatureFile": "off-label-0.1.17-app-bundle.tar.gz.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-app-bundle.tar.gz.sig",
+      "signatureBytes": 448,
+      "signatureSha256": "6487c3b839866af80db314485fb6672cbbac66343e333a631b72985229c9b0a9"
+    }
+  ]
+}

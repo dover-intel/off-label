@@ -1,0 +1,100 @@
+{
+  "product": "panorama",
+  "version": "0.1.14",
+  "publishedAtUtc": "2026-12-22T21:41:42Z",
+  "minisign": {
+    "keyId": "C9F55A648F37FF5B",
+    "publicKey": "RWRb/zePZFr1yfjsLy7hWL0jELhvYrGyX/iZFLYbeaLso9M2YCgWyJuH"
+  },
+  "checksumsUrl": "https://off-label.app/releases/v0.1.14/SHA256SUMS.txt",
+  "artifacts": [
+    {
+      "platform": "windows-x64",
+      "kind": "installer-nsis",
+      "filename": "Panorama-0.1.14-windows-x64-setup.exe",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-windows-x64-setup.exe",
+      "bytes": 27429222,
+      "sha256": "88112437fbc7ac63da7c383bf4e16cafb38e74bd6b5f6872320efc4b5601a6ef",
+      "signatureFile": "Panorama-0.1.14-windows-x64-setup.exe.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-windows-x64-setup.exe.sig",
+      "signatureBytes": 452,
+      "signatureSha256": "c590f37c78d6cf8316d1dfb7bb0204610179ed65494e603fdda294206b67976f"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "installer-msi",
+      "filename": "Panorama-0.1.14-windows-x64.msi",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-windows-x64.msi",
+      "bytes": 40929302,
+      "sha256": "c990caeb28b0020b61122bfd73ef873b5044a93bdfd8a53386f4546a5d38869b"
+    },
+    {
+      "platform": "windows-x64",
+      "kind": "installer-web",
+      "filename": "Panorama-Installer-win64.exe",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-Installer-win64.exe",
+      "bytes": 79872,
+      "sha256": "0e594117b2b58d17aff6c19da8e1f45b9d4d39a620ee1695cc247daae1496111"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "installer-dmg",
+      "filename": "Panorama-0.1.14-macos-universal.dmg",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.dmg",
+      "bytes": 88420118,
+      "sha256": "30e746aba367e2ba2a2720106343963ab7b7006323357e19646a4bde320d8750"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "installer-pkg",
+      "filename": "Panorama-0.1.14-macos-universal.pkg",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.pkg",
+      "bytes": 87357378,
+      "sha256": "2f0446adff8a87523b60646f387a8bd864da2b0890d34351087aa97c106cdaa1"
+    },
+    {
+      "platform": "macos-universal",
+      "kind": "updater-tar-gz",
+      "filename": "Panorama-0.1.14-macos-universal.app.tar.gz",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz",
+      "bytes": 87040590,
+      "sha256": "582b0b9233c978754bbba67ef40a7374f80808624b1fc67a343cab8e24f87611",
+      "signatureFile": "Panorama-0.1.14-macos-universal.app.tar.gz.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz.sig",
+      "signatureBytes": 456,
+      "signatureSha256": "7a17524cdcd896a8eb0fd08152f6bcf10875ebb51d6299c5c24c084ba21a59ed"
+    },
+    {
+      "platform": "linux-x64",
+      "kind": "installer-appimage",
+      "filename": "Panorama-0.1.14-linux-x64.AppImage",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-linux-x64.AppImage",
+      "bytes": 124570104,
+      "sha256": "25311762576ea230c074786e1786680974a396dec06d24f0480ae411301d3a90",
+      "signatureFile": "Panorama-0.1.14-linux-x64.AppImage.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-linux-x64.AppImage.sig",
+      "signatureBytes": 440,
+      "signatureSha256": "c151770396347066dbc50c93af68d95fcc1c4946c16f5a3ab561256e1ea0cc88"
+    },
+    {
+      "platform": "linux-x64",
+      "kind": "installer-deb",
+      "filename": "Panorama-0.1.14-linux-x64.deb",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-linux-x64.deb",
+      "bytes": 51342376,
+      "sha256": "8be57f9e7c9a67be8381f4c8f0093d14a3975be656299d55518a6eda1191f29e"
+    },
+    {
+      "platform": "cross-platform",
+      "kind": "hot-bundle",
+      "filename": "Panorama-0.1.14-app-bundle.tar.gz",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-app-bundle.tar.gz",
+      "bytes": 2094274,
+      "sha256": "fe24bd91545bdd11163f2ebc928defe9e53dbe2ff270184b13e0cbf5f4b0fb15",
+      "signatureFile": "Panorama-0.1.14-app-bundle.tar.gz.sig",
+      "signatureUrl": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-app-bundle.tar.gz.sig",
+      "signatureBytes": 444,
+      "signatureSha256": "63f37abfdc53fbd5dc31cc16e205d6ef3a60f6f117c9fc1e62e5e865aebfad1f"
+    }
+  ]
+}

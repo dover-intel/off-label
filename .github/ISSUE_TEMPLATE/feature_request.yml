@@ -1,0 +1,29 @@
+name: Feature Request
+description: Propose a focused capability, verifier check, or Add-on SDK enhancement.
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Offline Verifier / Trust Perimeter
+        - Terminal Installers
+        - Add-on SDK & Schemas
+        - Desktop / Mobile App
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What concrete workflow is blocked or degraded?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Minimal Proposal
+      description: Keep changes opt-in, zero-idle, and local-first.
+    validations:
+      required: true

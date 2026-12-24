@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability (Private)
+    url: https://off-label.app/.well-known/security.txt
+    about: Never open a public issue for a vulnerability. Report privately to security@doverintel.com.
+  - name: Browser & Offline Verifier
+    url: https://off-label.app/#verify
+    about: Verify installer checksums, Minisign signatures, and license receipts offline.
+  - name: Employer & IT Security Review
+    url: https://off-label.app/security/#work-laptop-review
+    about: Work-laptop architecture, local-first boundaries, and zero-telemetry guarantees.

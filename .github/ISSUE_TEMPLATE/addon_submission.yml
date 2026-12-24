@@ -1,0 +1,41 @@
+name: Community Add-on Submission
+description: Submit an audited, Ed25519-signed community add-on bundle or open neutral rail descriptor.
+labels: ["addon-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: "Run `node addon-sdk/addon-cli.mjs audit <manifest-or-bundle.json>` locally before submitting. Bundles must enforce zero idle compute, zero secrets, and `inAppKeyGeneration: false`."
+  - type: input
+    id: slug
+    attributes:
+      label: Add-on ID & Version
+      placeholder: "e.g. community.example.notes-bridge v1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Public Repository URL
+      placeholder: "https://github.com/..."
+    validations:
+      required: true
+  - type: input
+    id: keyid
+    attributes:
+      label: Signer Ed25519 Key ID & Bundle SHA-256
+      placeholder: "ed25519-... / sha256:..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: invariants
+    attributes:
+      label: Security Gate Checklist
+      options:
+        - label: Passes `node addon-sdk/addon-cli.mjs audit` with 0 errors
+          required: true
+        - label: Zero background timers, polling loops, or telemetry (`backgroundWork` is `none` or `on_demand`)
+          required: true
+        - label: Zero in-app key generation or hot spend keys (`inAppKeyGeneration: false`)
+          required: true
+        - label: Apache-2.0 or compatible SPDX license declared
+          required: true

@@ -1,0 +1,27 @@
+{
+  "version": "0.1.17",
+  "notes": "off-label v0.1.17: canonical off-label.app domain cutover, website-aligned restrained vivid intelligent-energy palette, subtle GPU ambient backdrop across desktop/onboarding/mobile, and silky-smooth animated composer focus border and motion polish.",
+  "pub_date": "2026-12-24T00:47:45.834Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYi96ZVBaRnIxeWZvYmN3cUwvNXoyZkR1VCs4cytaZFFEa2tZOSsxWVEzQVY0eTdQcUg3eFBjdHduOW1iSms3UFJvRXNnS3VxbDhjQ3QvcjNzR2U5ZXFnT3FjNTBwUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1NDE1CWZpbGU6UGFub3JhbWEtMC4xLjE0LW1hY29zLXVuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE0CnFpUFEyL0hua3pFUE9LUVowK01ONDhIN01uenhmSis4dHA4Um9yNzQ4WmdVNWhPRXRVTW5OREhBd1NiMVRmUGE5R3YxNDdQZlMzMmJnT2FncHZOTkRnPT0K",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz",
+      "sha256": "582b0b9233c978754bbba67ef40a7374f80808624b1fc67a343cab8e24f87611"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYi96ZVBaRnIxeWZvYmN3cUwvNXoyZkR1VCs4cytaZFFEa2tZOSsxWVEzQVY0eTdQcUg3eFBjdHduOW1iSms3UFJvRXNnS3VxbDhjQ3QvcjNzR2U5ZXFnT3FjNTBwUkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc1NDE1CWZpbGU6UGFub3JhbWEtMC4xLjE0LW1hY29zLXVuaXZlcnNhbC5hcHAudGFyLmd6CXZlcnNpb246MC4xLjE0CnFpUFEyL0hua3pFUE9LUVowK01ONDhIN01uenhmSis4dHA4Um9yNzQ4WmdVNWhPRXRVTW5OREhBd1NiMVRmUGE5R3YxNDdQZlMzMmJnT2FncHZOTkRnPT0K",
+      "url": "https://off-label.app/releases/v0.1.14/Panorama-0.1.14-macos-universal.app.tar.gz",
+      "sha256": "582b0b9233c978754bbba67ef40a7374f80808624b1fc67a343cab8e24f87611"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamlDdkZMeVNvNGxsRjlOVTZsSkFyVVZKYkxhWVp2ZzdraTBkL2xZY0pEWDJQNERVa0V1bmw0b3JiakZpeElmSzRCV2NmUkg4T04xYnJUNS9HTHh6cWJzSzRsNi9DK0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczMjMyCWZpbGU6b2ZmLWxhYmVsLTAuMS4xNy13aW5kb3dzLXg2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuMTcKSEJSRmR6TGhhUmtMK2xUVk8rQVZtcE1kRXQzaUJFcmxJc2xKRSt1WDQ1RkZ0cVhyaXJtenl4ZXpPU3RCbUlxVTN2NlhpTFZWbWs4WE1sTUgvU1YvQ3c9PQo=",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-windows-x64-setup.exe",
+      "sha256": "0dabea7a6c4c9b12d3ef770d2fe23ca55b999f47931abc7001692ac9afb33b0a"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSamlDdkZMeVNvNHBtUUdEaERLOTdLbTRVdVJFUC8xQU5xVjdJSlBtakFBYnVuOXE0aEcybXdWVkpGVlhkK1BSMEZXQnBSTDlDM2xDanBTWlBGUmI1djJiMEg1M1QxTkE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDczMjE5CWZpbGU6b2ZmLWxhYmVsXzAuMS4xN19hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMS4xNwpDYk53NXdLeG5BYzNqcU5VSi84TDdNaitITCttSlRmb2luM2Zqd1E1T3lhcVI5TVJqWGJIY3pwOWVMTHVLNXFia3kyZldWQ2RRY09ZdjJ1UFZUaEdDZz09Cg==",
+      "url": "https://off-label.app/releases/v0.1.17/off-label-0.1.17-linux-x64.AppImage",
+      "sha256": "f616b96a41ed57090cfdfe194799e9671937a3bc35a2f675144f6a7c2253bf74"
+    }
+  }
+}

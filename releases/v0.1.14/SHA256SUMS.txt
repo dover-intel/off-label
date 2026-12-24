@@ -1,0 +1,13 @@
+88112437fbc7ac63da7c383bf4e16cafb38e74bd6b5f6872320efc4b5601a6ef  Panorama-0.1.14-windows-x64-setup.exe
+c590f37c78d6cf8316d1dfb7bb0204610179ed65494e603fdda294206b67976f  Panorama-0.1.14-windows-x64-setup.exe.sig
+c990caeb28b0020b61122bfd73ef873b5044a93bdfd8a53386f4546a5d38869b  Panorama-0.1.14-windows-x64.msi
+0e594117b2b58d17aff6c19da8e1f45b9d4d39a620ee1695cc247daae1496111  Panorama-Installer-win64.exe
+30e746aba367e2ba2a2720106343963ab7b7006323357e19646a4bde320d8750  Panorama-0.1.14-macos-universal.dmg
+2f0446adff8a87523b60646f387a8bd864da2b0890d34351087aa97c106cdaa1  Panorama-0.1.14-macos-universal.pkg
+582b0b9233c978754bbba67ef40a7374f80808624b1fc67a343cab8e24f87611  Panorama-0.1.14-macos-universal.app.tar.gz
+7a17524cdcd896a8eb0fd08152f6bcf10875ebb51d6299c5c24c084ba21a59ed  Panorama-0.1.14-macos-universal.app.tar.gz.sig
+25311762576ea230c074786e1786680974a396dec06d24f0480ae411301d3a90  Panorama-0.1.14-linux-x64.AppImage
+c151770396347066dbc50c93af68d95fcc1c4946c16f5a3ab561256e1ea0cc88  Panorama-0.1.14-linux-x64.AppImage.sig
+8be57f9e7c9a67be8381f4c8f0093d14a3975be656299d55518a6eda1191f29e  Panorama-0.1.14-linux-x64.deb
+fe24bd91545bdd11163f2ebc928defe9e53dbe2ff270184b13e0cbf5f4b0fb15  Panorama-0.1.14-app-bundle.tar.gz
+63f37abfdc53fbd5dc31cc16e205d6ef3a60f6f117c9fc1e62e5e865aebfad1f  Panorama-0.1.14-app-bundle.tar.gz.sig
